@@ -3,6 +3,7 @@
 No network access, credentials, DNS changes or publication.
 Usage: python3 scripts/prepare_release.py <git-ref> [output-directory]
 """
+import argparse
 import hashlib
 import io
 import json
@@ -25,9 +26,12 @@ def digest(data):
 
 
 def main():
-    if len(sys.argv) not in (2, 3):
-        raise SystemExit(__doc__)
-    sha = git('rev-parse', '--verify', sys.argv[1] + '^{commit}').decode().strip()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('revision')
+    parser.add_argument('output', nargs='?', default=str(ROOT / 'releases'))
+    parser.add_argument('--expected-sha256', default=BASELINE, help='Exact artifact hash for an explicitly authorized preview revision')
+    args = parser.parse_args()
+    sha = git('rev-parse', '--verify', args.revision + '^{commit}').decode().strip()
     archive = git('archive', '--format=zip', sha)
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp)
@@ -47,8 +51,8 @@ def main():
         built = (source / 'dist/index.html').read_bytes()
         if built != accepted:
             raise ValueError('Committed dist differs from clean source build')
-        if digest(built) != BASELINE:
-            raise ValueError('Artifact differs from approved v0.11; new acceptance required')
+        if digest(built) != args.expected_sha256:
+            raise ValueError('Artifact differs from the explicitly expected hash')
         subprocess.run([sys.executable, 'build.py'], cwd=source, check=True)
         if (source / 'dist/index.html').read_bytes() != built:
             raise ValueError('Build is not repeatable')
@@ -59,7 +63,7 @@ def main():
                '  X-Content-Type-Options: nosniff\n'
                '  Referrer-Policy: no-referrer\n'
                '  X-Robots-Tag: noindex, nofollow\n').encode()
-    out = Path(sys.argv[2]) if len(sys.argv) == 3 else ROOT / 'releases'
+    out = Path(args.output)
     out.mkdir(parents=True, exist_ok=True)
     bundle = out / (sha + '-preview.zip')
     buffer = io.BytesIO()

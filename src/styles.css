@@ -8,3 +8,14 @@
 .mini .model-part.current{opacity:1}.mini .model-part.current .model-top{stroke:var(--red);stroke-width:3}.mini .model-part.current .model-number{fill:var(--red)}.mini .model-part.current .model-numtext{fill:white}
 
 .related{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.related small{margin-right:5px}.related button{font-size:12px;padding:6px 10px}
+
+/* Mobile retains the diagrams at a readable scale rather than shrinking targets. */
+.mobile-areas,.mobile-navigation,.mobile-hint{display:none}
+#tip{position:fixed;width:min(300px,calc(100vw - 16px))}
+@media screen and (max-width:700px){
+button,summary{min-height:44px}.tools button{min-width:44px}
+#workspace>.model-board{display:none}.mobile-areas{display:grid;gap:8px;margin:16px 0}.mobile-areas button{text-align:left;font-size:16px;padding:12px;line-height:1.4}.mobile-areas [aria-current]{border:2px solid var(--red)}
+.mini{display:none}.mobile-navigation{display:block;margin:16px 0}.mobile-navigation summary{cursor:pointer;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--tile)}
+.mobile-hint{display:block;font-size:14px}.pilot-stage{overflow-x:auto;padding:12px;overscroll-behavior-x:contain}.pilot-svg{width:1000px;min-width:1000px;max-height:none}.pilot-heading{display:block}.related button{max-width:100%;text-align:left}.work-detail{scroll-margin-top:12px}
+}
+@media print{body.dark{--paper:white;--ink:#172d42;--tile:white;--side:#dbe2e5;--muted:#607180;--red:#b51e35;--iso-roof:white;--iso-left:#c3cfdb;--iso-ground:#e2e8ee;--iso-edge:#9db0c2;--plate-end:#f4f7fa}.pilot-stage{overflow:visible}.pilot-svg{width:100%;min-width:0}#tip{display:none!important}}
