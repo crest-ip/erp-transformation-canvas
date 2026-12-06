@@ -19,6 +19,10 @@ node --check src/canvas.js
 
 Open `dist/index.html`. Everything is self-contained: no external libraries, services or backend are required. The source of truth is `src/` and `content/`; `dist/index.html` is generated.
 
+For an HTTP preview run `python3 -m http.server 8765 --bind 127.0.0.1 --directory dist`
+and open `http://127.0.0.1:8765/`. Exact-commit release packaging and the manual
+preview/production gates are documented in [deployment operations](docs/DEPLOYMENT.md).
+
 ## Product shape
 
 - Overview of twelve transformation areas using a light technical/isometric model board.
