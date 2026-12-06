@@ -1,0 +1,26 @@
+[
+  [
+    "data",
+    "integration"
+  ],
+  [
+    "fit",
+    "erp"
+  ],
+  [
+    "process",
+    "change"
+  ],
+  [
+    "test",
+    "cutover"
+  ],
+  [
+    "security",
+    "tech"
+  ],
+  [
+    "cutover",
+    "service"
+  ]
+]

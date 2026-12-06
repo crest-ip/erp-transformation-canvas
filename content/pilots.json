@@ -1,0 +1,512 @@
+{
+  "gov": [
+    [
+      "Scope, Planning & Coordination",
+      "Omfattning, planering & samordning",
+      "Do you share a view of everything that must be delivered?",
+      "Har ni en gemensam bild av allt som behöver genomföras?"
+    ],
+    [
+      "Resources & Capacity",
+      "Resurser & kapacitet",
+      "How do you free up key business staff?",
+      "Hur frigör ni verksamhetens nyckelpersoner?"
+    ],
+    [
+      "Dependencies & Decisions",
+      "Beroenden & beslut",
+      "How do you manage dependencies across teams?",
+      "Hur hanterar ni beroenden mellan delprojekt?"
+    ],
+    [
+      "Risk & Issue Management",
+      "Risker & problem",
+      "How do you identify risks early?",
+      "Hur upptäcker ni risker i tid?"
+    ],
+    [
+      "Financial Management",
+      "Ekonomistyrning",
+      "How do you track cost and resource use?",
+      "Hur följer ni upp kostnader och resurser?"
+    ],
+    [
+      "Supplier Management",
+      "Leverantörsstyrning",
+      "How is responsibility shared with suppliers?",
+      "Hur fördelas ansvaret med leverantörerna?"
+    ],
+    [
+      "Architecture Governance",
+      "Arkitekturstyrning",
+      "How do local decisions fit the whole?",
+      "Hur säkerställer ni att lokala beslut fungerar i helheten?"
+    ],
+    [
+      "Value Realization",
+      "Nyttorealisering",
+      "How do you track intended outcomes?",
+      "Hur följer ni upp avsedda resultat?"
+    ]
+  ],
+  "process": [
+    [
+      "Process Mapping",
+      "Processkartläggning",
+      "How well documented are your current ways of working?",
+      "Hur väl dokumenterade är era befintliga arbetssätt?"
+    ],
+    [
+      "Process Harmonization",
+      "Processharmonisering",
+      "Which local variations must remain?",
+      "Vilka lokala variationer behöver finnas kvar?"
+    ],
+    [
+      "Process Redesign",
+      "Processutveckling",
+      "Which ways of working must change?",
+      "Vilka arbetssätt behöver förändras?"
+    ],
+    [
+      "Roles & Responsibilities",
+      "Roller & ansvar",
+      "How will responsibilities and mandates change?",
+      "Hur påverkas ansvar och mandat?"
+    ],
+    [
+      "Cross-functional Flows",
+      "Tvärfunktionella flöden",
+      "Are handovers between teams understood?",
+      "Har ni koll på överlämningarna mellan avdelningar?"
+    ],
+    [
+      "Performance & Controls",
+      "Prestanda & kontroller",
+      "How will you verify the new ways of working?",
+      "Hur verifierar ni att nya arbetssätt fungerar?"
+    ]
+  ],
+  "data": [
+    [
+      "Information Ownership & Governance",
+      "Informationsägarskap & styrning",
+      "Is responsibility for information and its technical realization clearly allocated?",
+      "Är ansvaret för information respektive teknisk realisering tydligt fördelat?"
+    ],
+    [
+      "Business Information Requirements",
+      "Verksamhetens informationskrav",
+      "Have you described information needs independently of existing systems?",
+      "Har ni beskrivit informationsbehoven oberoende av befintliga system?"
+    ],
+    [
+      "Information Architecture & Modelling",
+      "Informationsarkitektur & modellering",
+      "Do business and solution specialists share an information model?",
+      "Har verksamheten och lösningsspecialisterna en gemensam informationsmodell?"
+    ],
+    [
+      "Information Requirements Verification",
+      "Verifiering av informationskrav",
+      "How do you verify that the standard solution meets information needs?",
+      "Hur verifierar ni att standardlösningen tillgodoser informationsbehoven?"
+    ],
+    [
+      "Data Discovery & Quality Analysis",
+      "Datainventering & kvalitetsanalys",
+      "Do you know how business information is realized in existing applications?",
+      "Vet ni hur informationen realiseras i befintliga applikationer?"
+    ],
+    [
+      "Data Mapping & Transformation",
+      "Datamappning & transformation",
+      "Can mapping be traced to business information requirements?",
+      "Kan datamappningen spåras till verksamhetens informationskrav?"
+    ],
+    [
+      "Data Cleansing & Preparation",
+      "Datarensning & förberedelser",
+      "Who determines what is correct information when data defects are found?",
+      "Vem avgör vad som är korrekt information när brister i data upptäcks?"
+    ],
+    [
+      "Migration & Validation",
+      "Migrering & validering",
+      "Do you verify information meaning as well as successful data transfer?",
+      "Verifierar ni informationens innebörd och inte bara att data överförts korrekt?"
+    ],
+    [
+      "Historical Data & Archiving",
+      "Historiska data & arkivering",
+      "Which historical information must remain available?",
+      "Vilken historisk information behöver verksamheten fortsatt kunna använda?"
+    ]
+  ],
+  "fit": [
+    [
+      "Standardization principles & priorities",
+      "Standardiseringsprinciper & prioriteringar",
+      "Does the business understand what adopting standard entails?",
+      "Är verksamheten införstådd med vad övergången till standard innebär?"
+    ],
+    [
+      "Business needs & requirements",
+      "Verksamhetsbehov & krav",
+      "Are needs expressed independently of the current solution?",
+      "Har ni formulerat behoven oberoende av dagens lösning?"
+    ],
+    [
+      "Use cases & user stories",
+      "Användningsfall & användarberättelser",
+      "Do you have concrete scenarios to verify the solution?",
+      "Har ni konkreta underlag för att verifiera lösningen?"
+    ],
+    [
+      "Existing processes & customizations",
+      "Befintliga processer & anpassningar",
+      "Which business needs do existing customizations serve?",
+      "Vilka verksamhetsbehov tillgodoser dagens anpassningar?"
+    ],
+    [
+      "Solution dialogue",
+      "Lösningsdialog",
+      "How do business representatives and solution specialists verify the standard solution together?",
+      "Hur verifierar verksamhetsrepresentanter och lösningsspecialister standardlösningen tillsammans?"
+    ],
+    [
+      "Business acceptance",
+      "Verksamhetsacceptans",
+      "How do you document business acceptance?",
+      "Hur dokumenterar ni verksamhetens acceptans?"
+    ],
+    [
+      "Target process models",
+      "Framtida processmodeller",
+      "Do you model future ways of working during the dialogue?",
+      "Dokumenterar ni framtida arbetssätt under dialogen?"
+    ],
+    [
+      "Identified gaps",
+      "Identifierade gap",
+      "How do you document and prioritize remaining gaps?",
+      "Hur dokumenterar och prioriterar ni kvarstående gap?"
+    ],
+    [
+      "Gap resolution",
+      "Gap-hantering",
+      "How do you evaluate and decide on alternatives for resolving gaps?",
+      "Hur utvärderar och beslutar ni om alternativa sätt att hantera gap?"
+    ]
+  ],
+  "change": [
+    [
+      "Impact assessment",
+      "Påverkansanalys",
+      "Which roles and teams will be affected and how?",
+      "Vilka roller och team påverkas och hur?"
+    ],
+    [
+      "Stakeholder engagement",
+      "Intressentdialog",
+      "How do you involve managers and affected employees?",
+      "Hur involverar ni chefer och berörda medarbetare?"
+    ],
+    [
+      "Communication",
+      "Kommunikation",
+      "How do you explain the changes to each audience?",
+      "Hur förklarar ni förändringen för respektive målgrupp?"
+    ],
+    [
+      "Skills & training",
+      "Kompetens & utbildning",
+      "Can staff practise new tasks before go-live?",
+      "Kan medarbetarna öva på nya uppgifter före driftstart?"
+    ],
+    [
+      "Readiness & adoption",
+      "Beredskap & införande",
+      "How do you assess readiness beyond training attendance?",
+      "Hur bedömer ni beredskap utöver utbildningsdeltagande?"
+    ],
+    [
+      "Reinforcement & feedback",
+      "Förstärkning & återkoppling",
+      "How do you identify and address adoption problems after launch?",
+      "Hur fångar ni upp och hanterar problem efter införandet?"
+    ]
+  ],
+  "erp": [
+    [
+      "Solution architecture",
+      "Lösningsarkitektur",
+      "How do you maintain a coherent solution across modules?",
+      "Hur håller ni ihop lösningen över modulgränser?"
+    ],
+    [
+      "Functional configuration",
+      "Funktionell konfiguration",
+      "Who can translate business requirements into configuration?",
+      "Vem kan omsätta verksamhetskrav i konfiguration?"
+    ],
+    [
+      "Extensions",
+      "Utökningar",
+      "How do you keep extensions compatible with future releases?",
+      "Hur håller ni utökningar kompatibla med framtida releaser?"
+    ],
+    [
+      "Reporting & analytics",
+      "Rapportering & analys",
+      "Which reports and calculations must be retained or redesigned?",
+      "Vilka rapporter och beräkningar måste behållas eller göras om?"
+    ],
+    [
+      "Configuration management",
+      "Konfigurationsstyrning",
+      "How do you document and control configuration changes?",
+      "Hur dokumenterar och styr ni konfigurationsändringar?"
+    ]
+  ],
+  "integration": [
+    [
+      "Business Processes & Functional Needs",
+      "Processer & funktionella behov",
+      "Which functionality must interact to support business processes?",
+      "Vilken funktionalitet behöver samverka för att stödja verksamhetens processer?"
+    ],
+    [
+      "Information Exchange Requirements",
+      "Krav på informationsutbyte",
+      "Have you described information exchanges independently of existing integrations?",
+      "Har ni beskrivit informationsutbyten oberoende av befintliga integrationer?"
+    ],
+    [
+      "Application Services & Responsibilities",
+      "Applikationstjänster & ansvar",
+      "Which application should provide each service and manage each information object?",
+      "Vilken applikation ska tillhandahålla respektive tjänst och hantera respektive informationsobjekt?"
+    ],
+    [
+      "Logical Application Landscape",
+      "Logiskt applikationslandskap",
+      "Do you have a logical target view of application responsibilities and interactions?",
+      "Har ni en logisk målbild för applikationernas ansvar och samverkan?"
+    ],
+    [
+      "Existing Systems & Interfaces",
+      "Befintliga system & gränssnitt",
+      "Which existing integrations must be retained, changed or retired?",
+      "Vilka integrationer behöver behållas, förändras eller avvecklas?"
+    ],
+    [
+      "Integration Architecture & Design",
+      "Integrationsarkitektur & design",
+      "Which integration patterns isolate changes in ERP data structures?",
+      "Vilka integrationsmönster isolerar förändringar i ERP-systemets datastrukturer?"
+    ],
+    [
+      "Target Application Landscape",
+      "Framtida applikationslandskap",
+      "How are functionality and information management allocated in the target landscape?",
+      "Hur fördelas funktionalitet och informationshantering i målbilden?"
+    ],
+    [
+      "Data Contracts & Transformation",
+      "Datakontrakt & transformation",
+      "Can data contracts and any canonical data models be traced to information requirements?",
+      "Kan datakontrakt och eventuella kanoniska datamodeller härledas till informationskraven?"
+    ],
+    [
+      "Integration Build & Verification",
+      "Integrationsutveckling & verifiering",
+      "How do you verify that integrations support business flows, not just message delivery?",
+      "Hur verifierar ni verksamhetsflöden och inte bara meddelandeöverföring?"
+    ],
+    [
+      "Transition, Coexistence & Decommissioning",
+      "Övergång, samexistens & avveckling",
+      "How do integrations work while old and new solutions coexist?",
+      "Hur fungerar integrationerna när gamla och nya lösningar samexisterar?"
+    ]
+  ],
+  "tech": [
+    [
+      "Hosting & environments",
+      "Drift & miljöer",
+      "Are responsibilities for hosting and environments clear?",
+      "Är ansvaret för drift och miljöer tydligt?"
+    ],
+    [
+      "Connectivity & network",
+      "Anslutning & nätverk",
+      "Can all sites and systems connect reliably?",
+      "Kan alla anläggningar och system ansluta tillförlitligt?"
+    ],
+    [
+      "Performance & scalability",
+      "Prestanda & skalbarhet",
+      "How do you validate peak workloads and response times?",
+      "Hur verifierar ni toppbelastning och svarstider?"
+    ],
+    [
+      "Availability & recovery",
+      "Tillgänglighet & återställning",
+      "Are recovery objectives and responsibilities agreed and tested?",
+      "Är återställningsmål och ansvar överenskomna och testade?"
+    ],
+    [
+      "Environment management",
+      "Miljöstyrning",
+      "How do you provision and maintain test and production environments?",
+      "Hur etablerar och underhåller ni test- och produktionsmiljöer?"
+    ]
+  ],
+  "security": [
+    [
+      "Information classification",
+      "Informationsklassning",
+      "Which information requires special protection or handling?",
+      "Vilken information kräver särskilt skydd eller hantering?"
+    ],
+    [
+      "Identity & access",
+      "Identitet & åtkomst",
+      "How do you design roles and access across organizations?",
+      "Hur utformar ni roller och åtkomst över organisationsgränser?"
+    ],
+    [
+      "Segregation of duties",
+      "Åtskillnad av ansvar",
+      "How do you prevent incompatible permissions?",
+      "Hur förhindrar ni oförenliga behörigheter?"
+    ],
+    [
+      "Regulatory requirements",
+      "Regelkrav",
+      "Which regulatory and contractual obligations apply to the target solution?",
+      "Vilka regel- och avtalskrav gäller för mållösningen?"
+    ],
+    [
+      "Security assurance",
+      "Säkerhetsverifiering",
+      "How do you verify controls and collect evidence?",
+      "Hur verifierar ni kontroller och samlar bevis?"
+    ],
+    [
+      "Monitoring & incidents",
+      "Övervakning & incidenter",
+      "Who detects and handles security incidents?",
+      "Vem upptäcker och hanterar säkerhetsincidenter?"
+    ]
+  ],
+  "test": [
+    [
+      "Test strategy & scenarios",
+      "Teststrategi & scenarier",
+      "Are tests based on business risks and requirements?",
+      "Utgår testerna från verksamhetsrisker och krav?"
+    ],
+    [
+      "Functional testing",
+      "Funktionstest",
+      "Who verifies configured functions against requirements?",
+      "Vem verifierar konfigurerade funktioner mot krav?"
+    ],
+    [
+      "Integration testing",
+      "Integrationstest",
+      "How do you verify exchanges and failure handling?",
+      "Hur verifierar ni informationsutbyten och felhantering?"
+    ],
+    [
+      "End-to-end testing",
+      "Helhetsflödestest",
+      "Can you test complete cross-functional business flows?",
+      "Kan ni testa kompletta verksamhetsövergripande flöden?"
+    ],
+    [
+      "Non-functional testing",
+      "Icke-funktionella tester",
+      "How do you verify performance security and resilience?",
+      "Hur verifierar ni prestanda, säkerhet och robusthet?"
+    ],
+    [
+      "Business acceptance",
+      "Verksamhetsacceptans",
+      "Who accepts the solution and on what evidence?",
+      "Vem accepterar lösningen och på vilka underlag?"
+    ]
+  ],
+  "cutover": [
+    [
+      "Rollout strategy",
+      "Utrullningsstrategi",
+      "How do you sequence sites and business units?",
+      "Hur ordnar ni införandet per anläggning och verksamhetsenhet?"
+    ],
+    [
+      "Cutover planning",
+      "Övergångsplanering",
+      "Are activities dependencies and owners coordinated?",
+      "Är aktiviteter, beroenden och ansvar samordnade?"
+    ],
+    [
+      "Rehearsal & readiness",
+      "Genrep & beredskap",
+      "Have you rehearsed the transition and agreed go/no-go criteria?",
+      "Har ni övat övergången och enats om beslutskriterier?"
+    ],
+    [
+      "Go-live execution",
+      "Driftsättning",
+      "How do you coordinate the actual switch and verification?",
+      "Hur samordnar ni själva övergången och verifieringen?"
+    ],
+    [
+      "Fallback & continuity",
+      "Återgång & kontinuitet",
+      "How can critical operations continue if the transition fails?",
+      "Hur kan kritisk verksamhet fortsätta om övergången misslyckas?"
+    ],
+    [
+      "Stabilization",
+      "Stabilisering",
+      "How do you manage issues and hand over to operations?",
+      "Hur hanterar ni problem och lämnar över till förvaltning?"
+    ]
+  ],
+  "service": [
+    [
+      "Service ownership",
+      "Förvaltningsansvar",
+      "Are business and technical responsibilities agreed?",
+      "Är verksamhetsmässigt och tekniskt ansvar överenskommet?"
+    ],
+    [
+      "Support & incidents",
+      "Support & incidenter",
+      "How are incidents triaged and resolved across providers?",
+      "Hur prioriteras och löses incidenter över leverantörsgränser?"
+    ],
+    [
+      "Release management",
+      "Releasehantering",
+      "How do you assess and prepare for platform updates?",
+      "Hur bedömer och förbereder ni plattformsuppdateringar?"
+    ],
+    [
+      "Regression & change control",
+      "Regression & ändringsstyrning",
+      "How do you verify that updates preserve critical business flows?",
+      "Hur verifierar ni att uppdateringar bevarar kritiska verksamhetsflöden?"
+    ],
+    [
+      "Continuous improvement",
+      "Kontinuerlig förbättring",
+      "How do you prioritize improvements from operational feedback?",
+      "Hur prioriterar ni förbättringar utifrån återkoppling från driften?"
+    ]
+  ]
+}

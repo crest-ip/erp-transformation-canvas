@@ -1,0 +1,51 @@
+[
+  [
+    "sales",
+    "Försäljning",
+    "Sales",
+    "order, kundåtaganden, priser",
+    "orders, customer commitments, pricing"
+  ],
+  [
+    "proc",
+    "Inköp",
+    "Procurement",
+    "leverantörer, avtal, beställningar",
+    "suppliers, contracts, purchase orders"
+  ],
+  [
+    "stock",
+    "Lager",
+    "Inventory",
+    "artiklar, saldon, reservationer",
+    "items, balances, reservations"
+  ],
+  [
+    "delivery",
+    "Leverans",
+    "Delivery",
+    "leveransplaner, utleveranser",
+    "delivery plans, shipments"
+  ],
+  [
+    "prod",
+    "Produktion",
+    "Manufacturing",
+    "tillverkningsorder, produktstrukturer",
+    "production orders, product structures"
+  ],
+  [
+    "project",
+    "Projekt & tjänster",
+    "Projects & services",
+    "projektstruktur, tid, kostnader",
+    "project structure, time, costs"
+  ],
+  [
+    "finance",
+    "Ekonomi",
+    "Finance",
+    "redovisning, kalkyler, avstämningar",
+    "accounting, costing, reconciliation"
+  ]
+]

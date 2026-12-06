@@ -1,0 +1,56 @@
+[
+  [
+    "orders",
+    "Vad händer med pågående tillverkningsorder?",
+    "What happens to open production orders?",
+    [
+      "prod",
+      "proc",
+      "stock",
+      "delivery",
+      "project",
+      "finance"
+    ],
+    [
+      "data",
+      "integration",
+      "test",
+      "cutover"
+    ]
+  ],
+  [
+    "custom",
+    "Vilka historiska kundanpassningar behöver vi behålla?",
+    "Which legacy customizations must we retain?",
+    [
+      "prod",
+      "finance",
+      "proc",
+      "sales"
+    ],
+    [
+      "process",
+      "fit",
+      "erp",
+      "change",
+      "test"
+    ]
+  ],
+  [
+    "history",
+    "Vilken historik behöver vi ha tillgång till?",
+    "Which historical information must remain accessible?",
+    [
+      "finance",
+      "prod",
+      "stock",
+      "project"
+    ],
+    [
+      "data",
+      "security",
+      "service",
+      "test"
+    ]
+  ]
+]

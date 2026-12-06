@@ -1,0 +1,134 @@
+[
+  [
+    "process",
+    "Processer & arbetssätt",
+    "Processes & operating model",
+    "Vilka arbetssätt behöver förändras?",
+    "Which ways of working must change?",
+    "Kartlägg processvariationer|Besluta framtida arbetssätt",
+    "Map process variants|Define future ways of working",
+    "Processmålbild",
+    "Target process model"
+  ],
+  [
+    "fit",
+    "Krav & standardisering",
+    "Requirements & fit-to-standard",
+    "Vilka anpassningar behöver vi behålla?",
+    "Which customizations must we retain?",
+    "Inventera behov|Bedöm standard och undantag",
+    "Inventory needs|Assess standard and exceptions",
+    "Beslutsunderlag för gap",
+    "Fit-gap decisions"
+  ],
+  [
+    "erp",
+    "ERP-lösning",
+    "ERP solution",
+    "Hur realiseras behoven i målplattformen?",
+    "How will needs be supported in the target platform?",
+    "Konfigurera|Verifiera extensions",
+    "Configure|Validate extensions",
+    "Konfigurerad lösning",
+    "Configured solution"
+  ],
+  [
+    "data",
+    "Information & data",
+    "Information & data",
+    "Vad behöver migreras eller arkiveras?",
+    "What must be migrated or archived?",
+    "Klassificera data|Rensa och migrera",
+    "Classify data|Cleanse and migrate",
+    "Verifierad migreringsplan",
+    "Validated migration plan"
+  ],
+  [
+    "integration",
+    "System & integrationer",
+    "Systems & integrations",
+    "Vilka informationsutbyten påverkas?",
+    "Which information exchanges are affected?",
+    "Kartlägg beroenden|Anpassa gränssnitt",
+    "Map dependencies|Adapt interfaces",
+    "Integrationsdesign",
+    "Integration design"
+  ],
+  [
+    "tech",
+    "Teknik & driftmiljö",
+    "Technology & hosting",
+    "Vilka tekniska förutsättningar krävs?",
+    "What technical conditions are required?",
+    "Dimensionera miljöer|Verifiera drift",
+    "Size environments|Validate hosting",
+    "Teknisk målmiljö",
+    "Target environment"
+  ],
+  [
+    "security",
+    "Säkerhet & compliance",
+    "Security & compliance",
+    "Hur upprätthåller vi krav och kontroller?",
+    "How do we maintain requirements and controls?",
+    "Klassa information|Verifiera åtkomst",
+    "Classify information|Validate access",
+    "Kontroll- och säkerhetsunderlag",
+    "Security and control evidence"
+  ],
+  [
+    "change",
+    "Organisation & förändring",
+    "Organization & change",
+    "Vilka människor och roller påverkas?",
+    "Which people and roles are affected?",
+    "Analysera påverkan|Förbered utbildning",
+    "Assess impact|Prepare training",
+    "Plan för organisatorisk beredskap",
+    "Organizational readiness plan"
+  ],
+  [
+    "test",
+    "Test & verifiering",
+    "Testing & validation",
+    "Hur vet vi att verksamheten fungerar?",
+    "How do we know the business works?",
+    "Definiera scenarier|Verifiera helhetsflöden",
+    "Define scenarios|Validate end-to-end flows",
+    "Acceptansunderlag",
+    "Acceptance evidence"
+  ],
+  [
+    "cutover",
+    "Övergång & kontinuitet",
+    "Transition & continuity",
+    "Hur undviker vi verksamhetsstörningar?",
+    "How do we avoid business disruption?",
+    "Planera cutover|Öva återgång",
+    "Plan cutover|Rehearse fallback",
+    "Övergångsplan",
+    "Cutover plan"
+  ],
+  [
+    "service",
+    "Förvaltning",
+    "Service management",
+    "Hur hanterar vi kontinuerliga releaser?",
+    "How do we handle continuous releases?",
+    "Etablera ansvar|Planera releasehantering",
+    "Establish ownership|Plan release management",
+    "Förvaltningsmodell",
+    "Service model"
+  ],
+  [
+    "gov",
+    "Programstyrning",
+    "Program governance",
+    "Hur samordnar vi arbetet?",
+    "How do we coordinate the work?",
+    "Planera resurser|Hantera risker och beroenden",
+    "Plan resources|Manage risks and dependencies",
+    "Samordnad programplan",
+    "Integrated program plan"
+  ]
+]

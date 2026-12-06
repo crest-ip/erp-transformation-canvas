@@ -1,0 +1,62 @@
+[
+  [
+    "all",
+    "Alla intressenter",
+    "All stakeholders",
+    []
+  ],
+  [
+    "manager",
+    "Verksamhetsansvarig",
+    "Business manager",
+    [
+      "process",
+      "fit",
+      "change",
+      "test",
+      "cutover"
+    ]
+  ],
+  [
+    "it",
+    "IT-ansvarig",
+    "IT lead",
+    [
+      "erp",
+      "integration",
+      "tech",
+      "service"
+    ]
+  ],
+  [
+    "data",
+    "Dataansvarig",
+    "Data lead",
+    [
+      "data",
+      "integration",
+      "security"
+    ]
+  ],
+  [
+    "security",
+    "Säkerhetsansvarig",
+    "Security lead",
+    [
+      "security",
+      "tech",
+      "data"
+    ]
+  ],
+  [
+    "lead",
+    "Programledare",
+    "Program lead",
+    [
+      "gov",
+      "cutover",
+      "test",
+      "change"
+    ]
+  ]
+]

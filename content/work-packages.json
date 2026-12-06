@@ -1,0 +1,170 @@
+{
+  "process": [
+    [
+      "Kartlägg processvariationer",
+      "Besluta framtida arbetssätt"
+    ],
+    [
+      "Map process variants",
+      "Define future ways of working"
+    ],
+    [
+      "Processmålbild",
+      "Target process model"
+    ]
+  ],
+  "fit": [
+    [
+      "Inventera behov",
+      "Bedöm standard och undantag"
+    ],
+    [
+      "Inventory needs",
+      "Assess standard and exceptions"
+    ],
+    [
+      "Beslutsunderlag för gap",
+      "Fit-gap decisions"
+    ]
+  ],
+  "erp": [
+    [
+      "Konfigurera",
+      "Verifiera extensions"
+    ],
+    [
+      "Configure",
+      "Validate extensions"
+    ],
+    [
+      "Konfigurerad lösning",
+      "Configured solution"
+    ]
+  ],
+  "data": [
+    [
+      "Klassificera data",
+      "Rensa och migrera"
+    ],
+    [
+      "Classify data",
+      "Cleanse and migrate"
+    ],
+    [
+      "Verifierad migreringsplan",
+      "Validated migration plan"
+    ]
+  ],
+  "integration": [
+    [
+      "Kartlägg beroenden",
+      "Anpassa gränssnitt"
+    ],
+    [
+      "Map dependencies",
+      "Adapt interfaces"
+    ],
+    [
+      "Integrationsdesign",
+      "Integration design"
+    ]
+  ],
+  "tech": [
+    [
+      "Dimensionera miljöer",
+      "Verifiera drift"
+    ],
+    [
+      "Size environments",
+      "Validate hosting"
+    ],
+    [
+      "Teknisk målmiljö",
+      "Target environment"
+    ]
+  ],
+  "security": [
+    [
+      "Klassa information",
+      "Verifiera åtkomst"
+    ],
+    [
+      "Classify information",
+      "Validate access"
+    ],
+    [
+      "Kontroll- och säkerhetsunderlag",
+      "Security and control evidence"
+    ]
+  ],
+  "change": [
+    [
+      "Analysera påverkan",
+      "Förbered utbildning"
+    ],
+    [
+      "Assess impact",
+      "Prepare training"
+    ],
+    [
+      "Plan för organisatorisk beredskap",
+      "Organizational readiness plan"
+    ]
+  ],
+  "test": [
+    [
+      "Definiera scenarier",
+      "Verifiera helhetsflöden"
+    ],
+    [
+      "Define scenarios",
+      "Validate end-to-end flows"
+    ],
+    [
+      "Acceptansunderlag",
+      "Acceptance evidence"
+    ]
+  ],
+  "cutover": [
+    [
+      "Planera cutover",
+      "Öva återgång"
+    ],
+    [
+      "Plan cutover",
+      "Rehearse fallback"
+    ],
+    [
+      "Övergångsplan",
+      "Cutover plan"
+    ]
+  ],
+  "service": [
+    [
+      "Etablera ansvar",
+      "Planera releasehantering"
+    ],
+    [
+      "Establish ownership",
+      "Plan release management"
+    ],
+    [
+      "Förvaltningsmodell",
+      "Service model"
+    ]
+  ],
+  "gov": [
+    [
+      "Planera resurser",
+      "Hantera risker och beroenden"
+    ],
+    [
+      "Plan resources",
+      "Manage risks and dependencies"
+    ],
+    [
+      "Samordnad programplan",
+      "Integrated program plan"
+    ]
+  ]
+}
