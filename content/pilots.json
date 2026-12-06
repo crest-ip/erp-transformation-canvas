@@ -59,8 +59,8 @@
     [
       "Process Harmonization",
       "Processharmonisering",
-      "Which local variations must remain?",
-      "Vilka lokala variationer behöver finnas kvar?"
+      "Which differences create business value rather than historical complexity?",
+      "Vilka skillnader skapar affärsvärde snarare än historisk komplexitet?"
     ],
     [
       "Process Redesign",
@@ -85,6 +85,42 @@
       "Prestanda & kontroller",
       "How will you verify the new ways of working?",
       "Hur verifierar ni att nya arbetssätt fungerar?"
+    ],
+    [
+      "Business Strategy & Priorities",
+      "Verksamhetsstrategi & prioriteringar",
+      "Where does the business need to differentiate?",
+      "Var behöver verksamheten differentiera sig?"
+    ],
+    [
+      "Business Capability Mapping",
+      "Förmågekartläggning",
+      "Which capabilities are affected by the ERP transformation?",
+      "Vilka verksamhetsförmågor påverkas av ERP-transformationen?"
+    ],
+    [
+      "Core / Non-core Assessment",
+      "Core / Non-core-analys",
+      "Has management agreed where differentiation matters?",
+      "Har ledningen tagit ställning till var verksamheten behöver vara unik?"
+    ],
+    [
+      "Capability Realization Analysis",
+      "Analys av förmågors realisering",
+      "How do processes, people, information and systems realize the capabilities today?",
+      "Hur realiseras förmågorna idag genom processer, människor, information och system?"
+    ],
+    [
+      "Process Architecture",
+      "Processarkitektur",
+      "How do processes collaborate to realize capabilities?",
+      "Hur samverkar processerna för att realisera förmågorna?"
+    ],
+    [
+      "Operating Model",
+      "Verksamhetsmodell",
+      "Which responsibilities and resources should be shared or remain local?",
+      "Vilka ansvar och resurser bör vara gemensamma respektive lokala?"
     ]
   ],
   "data": [

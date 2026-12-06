@@ -19,3 +19,24 @@ button,summary{min-height:44px}.tools button{min-width:44px}
 .mobile-hint{display:block;font-size:14px}.pilot-stage{overflow-x:auto;padding:12px;overscroll-behavior-x:contain}.pilot-svg{width:1000px;min-width:1000px;max-height:none}.pilot-heading{display:block}.related button{max-width:100%;text-align:left}.work-detail{scroll-margin-top:12px}
 }
 @media print{body.dark{--paper:white;--ink:#172d42;--tile:white;--side:#dbe2e5;--muted:#607180;--red:#b51e35;--iso-roof:white;--iso-left:#c3cfdb;--iso-ground:#e2e8ee;--iso-edge:#9db0c2;--plate-end:#f4f7fa}.pilot-stage{overflow:visible}.pilot-svg{width:100%;min-width:0}#tip{display:none!important}}
+
+/* Optional method views use the established technical board palette. */
+.method-view{margin:20px 0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--tile);scroll-margin-top:16px}
+.method-view summary{padding:10px;min-height:44px;color:var(--ink)}
+.method-view summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.method-scroll{overflow-x:auto;margin:16px 0;overscroll-behavior-x:contain}
+.method-view table{border-collapse:separate;border-spacing:5px;width:100%;text-align:left}
+.method-view caption{text-align:left;font-weight:bold;padding:10px 5px}
+.method-view th,.method-view td{border:1px solid var(--iso-edge);padding:14px;vertical-align:top;background:var(--iso-roof);line-height:1.45}
+.method-view th{background:var(--iso-ground)}
+.method-view td strong{display:block}.method-view td p{margin:8px 0 0}
+.capability-map{min-width:1000px;table-layout:fixed;font-size:14px}.capability-map th:first-child{width:125px}
+.capability-map td{box-shadow:0 4px 0 var(--iso-left)}.capability-map td span{display:block;margin-top:12px;font-size:13px}
+.capability-map .example-class{display:none}.show-example .example-class{display:block}.show-example .unclassified{display:none}
+.example-class.core{border-left:3px solid var(--red);padding-left:6px}.example-class.non-core{border-left:3px solid var(--iso-edge);padding-left:6px}
+.example-control{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.example-control input{width:22px;height:22px;flex:none;accent-color:var(--red)}
+.decision-matrix{min-width:620px;table-layout:fixed}.decision-matrix th:first-child{width:24%}.decision-matrix td strong{color:var(--red)}
+.method-principle{border-left:3px solid var(--red);padding-left:12px;font-weight:bold}.method-view button{max-width:100%;text-align:left;min-height:44px}
+/* The expanded area 02 must not shrink its labels to fit a viewport-height cap. */
+.pilot-svg:has([data-work="11"]){max-height:none}
+@media print{.method-scroll{overflow:visible}.capability-map{min-width:0;font-size:10px}.capability-map th:first-child{width:auto}.method-view th,.method-view td{padding:6px}.decision-matrix{min-width:0}}
